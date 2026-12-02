@@ -434,13 +434,15 @@
   });
 
   /* ───────────────── Works ───────────────── */
-  const works = $('.works'), track = $('.works__track');
-  const cards = $$('.work', track);
+  // GAMES と APPS の 2 つの欄で、それぞれ横スクロールを作る
   const mm = gsap.matchMedia();
+  $$('.works').forEach(works => {
+  const track = $('.works__track', works);
+  const cards = $$('.work', track);
   mm.add('(min-width: 981px)', () => {
     works.classList.add('is-horizontal');
     const dist = () => track.scrollWidth - innerWidth;
-    const cur = $('.works__cur'), bar = $('.works__bar i');
+    const cur = $('.works__cur', works), bar = $('.works__bar i', works);
     const hTween = gsap.to(track, {
       x: () => -dist(), ease: 'none',
       scrollTrigger: {
@@ -466,7 +468,7 @@
       gsap.fromTo($$('.phone img, .tablet img', card), { clipPath: 'inset(100% 0 0 0 round 30px)' }, { clipPath: 'inset(0% 0 0 0 round 30px)', stagger: .15, ease: 'none', scrollTrigger: { ...ca, start: 'left 90%', end: 'left 30%' } });
       gsap.from(card.querySelector('.work__index'), { yPercent: 100, ease: 'none', scrollTrigger: { ...ca, start: 'left 70%', end: 'center center' } });
     });
-    gsap.from('.work-end > *', { y: 60, opacity: 0, stagger: .1, ease: 'none', scrollTrigger: { trigger: '.work-end', containerAnimation: hTween, start: 'left 90%', end: 'center 60%', scrub: true } });
+    gsap.from($$('.work-end > *', works), { y: 60, opacity: 0, stagger: .1, ease: 'none', scrollTrigger: { trigger: $('.work-end', works), containerAnimation: hTween, start: 'left 90%', end: 'center 60%', scrub: true } });
     return () => { works.classList.remove('is-horizontal'); gsap.set(track, { clearProps: 'x' }); };
   });
   mm.add('(max-width: 980px)', () => {
@@ -475,6 +477,7 @@
       gsap.fromTo(card.querySelector('.work__visual'), { yPercent: 10 }, { yPercent: -6, ease: 'none', scrollTrigger: { trigger: card, start: 'top bottom', end: 'bottom top', scrub: true } });
       gsap.fromTo($$('.phone img, .tablet img', card), { clipPath: 'inset(100% 0 0 0 round 24px)' }, { clipPath: 'inset(0% 0 0 0 round 24px)', duration: 1.4, stagger: .15, ease: 'expo.inOut', scrollTrigger: { trigger: card, start: 'top 75%' } });
     });
+  });
   });
 
   /* ───────────────── Movies entrance ───────────────── */

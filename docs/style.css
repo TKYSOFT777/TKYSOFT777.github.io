@@ -386,3 +386,7 @@ html[lang="de"] .about__lead{hyphens:auto}
 .review-badge{display:inline-flex;align-items:center;gap:8px;margin-bottom:18px;padding:6px 14px;border-radius:99px;background:#f2a516;color:#fff;font-weight:600;font-size:.66rem}
 .review-badge i{width:7px;height:7px;border-radius:50%;border:2px solid #fff;border-top-color:transparent;animation:spin 1s linear infinite}
 .work__badge:empty{display:none}
+
+/* APPS 欄：GAMES と見分けやすいよう背景を少し変える */
+.works--apps{background:var(--paper-2)}
+.works--apps .sec-line::before{background:var(--paper-2)}

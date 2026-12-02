@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css">
-<link rel="stylesheet" href="style.css?v=20261128a">
+<link rel="stylesheet" href="style.css?v=20261202a">
 </head>
 <body class="is-loading">
 
@@ -63,7 +63,8 @@
   </a>
   <nav class="nav" aria-label="メインメニュー">
     <a href="#about" data-magnet><span data-text="About">About</span></a>
-    <a href="#works" data-magnet><span data-text="Works">Works</span></a>
+    <a href="#works" data-magnet><span data-text="Games">Games</span></a>
+    <a href="#apps" data-magnet><span data-text="Apps">Apps</span></a>
     <a href="#movies" data-magnet><span data-text="Movies">Movies</span></a>
     <a href="#craft" data-magnet><span data-text="Craft">Craft</span></a>
     <a href="#contact" class="nav__cta" data-magnet>Contact</a>
@@ -90,7 +91,7 @@
     </div>
     <h1 class="hero__title" aria-label="TKYSOFT"><span class="split" aria-hidden="true">TKYSOFT</span></h1>
     <p class="hero__sub"><span class="reveal-line">Software Developer</span><span class="reveal-line">&amp; Game Showcaser</span></p>
-    <a class="hero__news" data-store="6836314348" href="https://apps.apple.com/jp/app/qrultra/id6836314348" target="_blank" rel="noopener" data-magnet><span class="mono">NEW</span><span data-i18n="news"><b>QRultra</b> 配信中</span> <i>↗</i></a>
+    <a class="hero__news" href="#apps" data-magnet><span class="mono">NEW</span><span data-i18n="news"><b>新作アプリ 3本</b> 配信中</span> <i>→</i></a>
   </div>
   <div class="hero__meta">
     <span class="mono">iOS / iPadOS — Games &amp; Apps</span>
@@ -121,27 +122,27 @@
     </div>
   </div>
   <div class="stats">
-    <div class="stat"><b data-count="6">0</b><span>Titles</span><small data-i18n="s1">ゲーム &amp; アプリ</small></div>
+    <div class="stat"><b data-count="9">0</b><span>Titles</span><small data-i18n="s1">ゲーム &amp; アプリ</small></div>
     <div class="stat"><b data-count="10">0</b><span>Languages</span><small data-i18n="s2">多言語対応</small></div>
     <div class="stat"><b data-count="2">0</b><span>Platforms</span><small>iPhone / iPad</small></div>
     <div class="stat"><b data-count="100" data-suffix="%">0</b><span>Indie</span><small data-i18n="s4">企画から運営まで</small></div>
   </div>
 </section>
 
-<!-- ───────── Works (horizontal on desktop) ───────── -->
+<!-- ───────── Games (horizontal on desktop) ───────── -->
 <section class="works" id="works">
   <div class="works__pin">
     <div class="works__top">
       <div class="sec-head">
-        <span class="sec-num mono">02</span><span class="sec-line"></span><span class="sec-label mono">WORKS</span>
+        <span class="sec-num mono">02</span><span class="sec-line"></span><span class="sec-label mono">GAMES</span>
       </div>
       <div class="works__row">
-        <h2 class="works__title"><span class="split">Games</span> <span class="amp">&amp;</span> <span class="split">Apps</span></h2>
+        <h2 class="works__title"><span class="split">Games</span></h2>
         <div class="works__count mono"><b class="works__cur">01</b> / <span class="works__total">05</span><span class="works__bar"><i></i></span></div>
       </div>
     </div>
 
-    <div class="works__track">
+    <div class="works__track" data-cat="game">
       <article class="work" data-game="palettebullet" style="--accent:#ff4f8b;--accent2:#2fb3ff">
         <div class="work__info">
           <span class="work__badge"></span>
@@ -202,26 +203,6 @@
         <span class="work__index">03</span>
       </article>
 
-      <article class="work" data-game="displazma" style="--accent:#8a5cff;--accent2:#14d2c8">
-        <div class="work__info">
-          <span class="work__badge"></span>
-          <div class="work__head">
-            <img class="work__icon" src="assets/games/displazma-icon.jpg" alt="" width="84" height="84">
-            <div><span class="work__tag mono">SOCIAL · iPhone / iPad</span><h3 class="work__name">DISPLAZMA</h3></div>
-          </div>
-          <p class="work__catch" data-i18n="dzCatch">ペルソナで語り、考えをつなぐ</p>
-          <p class="work__desc" data-i18n="dzDesc">ひとつのアカウントで、いくつものペルソナを。枝分かれするスレッドと、人とテーマの距離が見えるリレーションで、あなたの考えが誰かの考えとつながっていく。</p>
-          <ul class="work__chips mono"><li>SwiftUI</li><li>Node.js</li><li>In Development</li></ul>
-          <div class="work__links"></div>
-        </div>
-        <div class="work__visual" data-tilt>
-          <div class="phone phone--back"><img src="assets/games/displazma-2.jpg" alt="DISPLAZMA のスレッド画面（開発中）" loading="lazy"></div>
-          <div class="phone"><img src="assets/games/displazma-1.jpg" alt="DISPLAZMA のホーム画面（開発中）" loading="lazy"></div>
-          <span class="work__glow"></span>
-        </div>
-        <span class="work__index">04</span>
-      </article>
-
       <article class="work" data-game="barcraft" style="--accent:#d49a45;--accent2:#a65e3e">
         <div class="work__info">
           <span class="work__badge"></span>
@@ -242,6 +223,29 @@
         <span class="work__index">05</span>
       </article>
 
+      <div class="work-end">
+        <svg viewBox="0 0 556.0 518.5" aria-hidden="true"><use href="#tk-mark"/></svg>
+        <p class="work-end__big">Next game<br>is <em>loading…</em></p>
+        <p class="work-end__sub" data-i18n="endSub">次の作品を開発中です。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── Apps (horizontal on desktop) ───────── -->
+<section class="works works--apps" id="apps">
+  <div class="works__pin">
+    <div class="works__top">
+      <div class="sec-head">
+        <span class="sec-num mono">03</span><span class="sec-line"></span><span class="sec-label mono">APPS</span>
+      </div>
+      <div class="works__row">
+        <h2 class="works__title"><span class="split">Apps</span></h2>
+        <div class="works__count mono"><b class="works__cur">01</b> / <span class="works__total">05</span><span class="works__bar"><i></i></span></div>
+      </div>
+    </div>
+
+    <div class="works__track" data-cat="app">
       <article class="work" data-game="qrultra" style="--accent:#2fd39a;--accent2:#14b8c8">
         <div class="work__info">
           <span class="work__badge"></span>
@@ -282,10 +286,70 @@
         <span class="work__index">07</span>
       </article>
 
+      <article class="work" data-game="meterledger" style="--accent:#f08a24;--accent2:#f5b400">
+        <div class="work__info">
+          <span class="work__badge"></span>
+          <div class="work__head">
+            <a href="https://tkysoft777.github.io/meterledger/"><img class="work__icon" src="assets/games/meterledger-icon.jpg" alt="メーターヨミトル" width="84" height="84"></a>
+            <div><span class="work__tag mono">BUSINESS · iPhone / iPad</span><h3 class="work__name">メーターヨミトル</h3></div>
+          </div>
+          <p class="work__catch" data-i18n="mlCatch">メーターを撮るだけで点検台帳に</p>
+          <p class="work__desc" data-i18n="mlDesc">針メーター・デジタル表示・回転式メーター・設備の銘板を撮って読み取り。注意・異常の判定、日時入りの証拠写真、PDF 点検報告書まで。写真も記録も端末の外に出ません。</p>
+          <ul class="work__chips mono"><li>Free + Pro</li><li>On-device</li><li>PDF Report</li><li>Japan only</li></ul>
+          <div class="work__links"></div>
+        </div>
+        <div class="work__visual" data-tilt>
+          <div class="phone phone--back"><img src="assets/games/meterledger-2.jpg" alt="メーターヨミトルの今日の点検画面" loading="lazy"></div>
+          <div class="phone"><img src="assets/games/meterledger-1.jpg" alt="メーターヨミトルの針メーター読み取り画面" loading="lazy"></div>
+          <span class="work__glow"></span>
+        </div>
+        <span class="work__index">08</span>
+      </article>
+
+      <article class="work" data-game="yubisashiky" style="--accent:#f5c400;--accent2:#ff8a00">
+        <div class="work__info">
+          <span class="work__badge"></span>
+          <div class="work__head">
+            <a href="https://tkysoft777.github.io/yubisashi-ky/"><img class="work__icon" src="assets/games/yubisashiky-icon.jpg" alt="ゆびさしKY" width="84" height="84"></a>
+            <div><span class="work__tag mono">SAFETY · iPhone / iPad</span><h3 class="work__name">ゆびさしKY</h3></div>
+          </div>
+          <p class="work__catch" data-i18n="kyCatch">撮って・点検・ヨシ！のKY記録</p>
+          <p class="work__desc" data-i18n="kyDesc">作業前のKY（危険予知）と指差呼称を、文字を打たずに声とタップで記録。現場写真・点検結果・声を封印して、あとから書き換えると分かる記録として残します。報告書PDFはそのまま元請に提出できます。</p>
+          <ul class="work__chips mono"><li>Free + Pro</li><li>Voice</li><li>Tamper-evident</li><li>Japan only</li></ul>
+          <div class="work__links"></div>
+        </div>
+        <div class="work__visual" data-tilt>
+          <div class="phone phone--back"><img src="assets/games/yubisashiky-2.jpg" alt="ゆびさしKYのホーム画面" loading="lazy"></div>
+          <div class="phone"><img src="assets/games/yubisashiky-1.jpg" alt="ゆびさしKYの現場チェック画面" loading="lazy"></div>
+          <span class="work__glow"></span>
+        </div>
+        <span class="work__index">09</span>
+      </article>
+
+      <article class="work" data-game="displazma" style="--accent:#8a5cff;--accent2:#14d2c8">
+        <div class="work__info">
+          <span class="work__badge"></span>
+          <div class="work__head">
+            <img class="work__icon" src="assets/games/displazma-icon.jpg" alt="" width="84" height="84">
+            <div><span class="work__tag mono">SOCIAL · iPhone / iPad</span><h3 class="work__name">DISPLAZMA</h3></div>
+          </div>
+          <p class="work__catch" data-i18n="dzCatch">ペルソナで語り、考えをつなぐ</p>
+          <p class="work__desc" data-i18n="dzDesc">ひとつのアカウントで、いくつものペルソナを。枝分かれするスレッドと、人とテーマの距離が見えるリレーションで、あなたの考えが誰かの考えとつながっていく。</p>
+          <ul class="work__chips mono"><li>SwiftUI</li><li>Node.js</li><li>In Development</li></ul>
+          <div class="work__links"></div>
+        </div>
+        <div class="work__visual" data-tilt>
+          <div class="phone phone--back"><img src="assets/games/displazma-2.jpg" alt="DISPLAZMA のスレッド画面（開発中）" loading="lazy"></div>
+          <div class="phone"><img src="assets/games/displazma-1.jpg" alt="DISPLAZMA のホーム画面（開発中）" loading="lazy"></div>
+          <span class="work__glow"></span>
+        </div>
+        <span class="work__index">04</span>
+      </article>
+
       <div class="work-end">
         <svg viewBox="0 0 556.0 518.5" aria-hidden="true"><use href="#tk-mark"/></svg>
-        <p class="work-end__big">Next game<br>is <em>loading…</em></p>
-        <p class="work-end__sub" data-i18n="endSub">次の作品を開発中です。</p>
+        <p class="work-end__big">Next app<br>is <em>loading…</em></p>
+        <p class="work-end__sub" data-i18n="endSubApp">次のアプリも開発中です。</p>
       </div>
     </div>
   </div>
@@ -294,7 +358,7 @@
 <!-- ───────── Movies ───────── -->
 <section class="section movies" id="movies">
   <div class="sec-head">
-    <span class="sec-num mono">03</span><span class="sec-line"></span><span class="sec-label mono">MOVIES</span>
+    <span class="sec-num mono">04</span><span class="sec-line"></span><span class="sec-label mono">MOVIES</span>
   </div>
   <div class="movies__row">
     <h2 class="movies__title"><span class="split">Watch</span> <em class="split">it play.</em></h2>
@@ -321,7 +385,7 @@
 <!-- ───────── Craft ───────── -->
 <section class="section craft" id="craft">
   <div class="sec-head">
-    <span class="sec-num mono">04</span><span class="sec-line"></span><span class="sec-label mono">CRAFT</span>
+    <span class="sec-num mono">05</span><span class="sec-line"></span><span class="sec-label mono">CRAFT</span>
   </div>
   <h2 class="craft__title" data-fill data-i18n="craftTitle">つくり方も、<em>回路</em>のように。</h2>
   <div class="craft__grid">
@@ -356,7 +420,7 @@
 <section class="contact" id="contact">
   <canvas class="contact__circuit" aria-hidden="true"></canvas>
   <div class="contact__inner">
-    <span class="sec-label mono">05 — CONTACT</span>
+    <span class="sec-label mono">06 — CONTACT</span>
     <h2 class="contact__title"><span class="split">Let’s</span> <em class="split">connect.</em></h2>
     <p data-rise data-i18n="contactP">ゲームの感想・不具合のご報告・お仕事のご相談など、お気軽にどうぞ。</p>
     <a class="contact__mail" href="mailto:tkysoft777@gmail.com" data-magnet data-cursor="MAIL">
@@ -383,9 +447,9 @@
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js" defer></script>
-<script src="videos.js?v=20261128a" defer></script>
-<script src="i18n.js?v=20261128a" defer></script>
-<script src="games.js?v=20261128a" defer></script>
-<script src="main.js?v=20261128a" defer></script>
+<script src="videos.js?v=20261202a" defer></script>
+<script src="i18n.js?v=20261202a" defer></script>
+<script src="games.js?v=20261202a" defer></script>
+<script src="main.js?v=20261202a" defer></script>
 </body>
 </html>
