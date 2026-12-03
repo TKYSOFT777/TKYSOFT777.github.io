@@ -20,6 +20,7 @@ window.TKY_GAMES = {
   pilecount:     { cat: "app",  status: "live",   appId: "6837785069", jpOnly: true, support: "", page: "https://tkysoft777.github.io/pilecount/" },
   meterledger:   { cat: "app",  status: "live",   appId: "6840463604", jpOnly: true, support: "https://tkysoft777.github.io/meterledger/support/", page: "https://tkysoft777.github.io/meterledger/" },
   yubisashiky:   { cat: "app",  status: "live",   appId: "6840462964", jpOnly: true, support: "https://tkysoft777.github.io/yubisashi-ky/support/", page: "https://tkysoft777.github.io/yubisashi-ky/" },
+  countback:     { cat: "app",  status: "live",   appId: "6842442153", support: "https://tkysoft777.github.io/countback/support/", page: "https://tkysoft777.github.io/countback/" },
   supernova:     { cat: "game", status: "soon",   appId: "",           support: "" },
   displazma:     { cat: "app",  status: "soon",   appId: "",           support: "" },
 };
@@ -69,7 +70,8 @@ window.TKY_GAMES = {
   const foot = document.querySelector('.footer__links');
   if (foot) {
     foot.innerHTML = cards.filter(c => (G[c.dataset.game] || {}).status === 'live').map(c => {
-      const g = G[c.dataset.game], name = c.querySelector('.work__name').textContent;
+      const g = G[c.dataset.game], el = c.querySelector('.work__name');
+      const name = el.dataset.i18n ? `<span data-i18n="${el.dataset.i18n}">${el.textContent}</span>` : el.textContent;   // 言語で名前が変わるアプリ（ダンドリ／Countback）
       return `<a data-store="${g.appId}"${jp(g)} href="https://apps.apple.com/app/id${g.appId}" target="_blank" rel="noopener">${name} <span aria-hidden="true">↗</span></a>`;
     }).join('');
   }
