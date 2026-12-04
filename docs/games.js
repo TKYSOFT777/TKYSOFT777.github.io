@@ -21,6 +21,7 @@ window.TKY_GAMES = {
   meterledger:   { cat: "app",  status: "live",   appId: "6840463604", jpOnly: true, support: "https://tkysoft777.github.io/meterledger/support/", page: "https://tkysoft777.github.io/meterledger/" },
   yubisashiky:   { cat: "app",  status: "live",   appId: "6840462964", jpOnly: true, support: "https://tkysoft777.github.io/yubisashi-ky/support/", page: "https://tkysoft777.github.io/yubisashi-ky/" },
   countback:     { cat: "app",  status: "live",   appId: "6842442153", support: "https://tkysoft777.github.io/countback/support/", page: "https://tkysoft777.github.io/countback/" },
+  practicalcalc: { cat: "app",  status: "live",   appId: "6843053054", support: "https://tkysoft777.github.io/practicalcalc/support/", supportEn: "https://tkysoft777.github.io/practicalcalc/en/support/" },
   supernova:     { cat: "game", status: "soon",   appId: "",           support: "" },
   displazma:     { cat: "app",  status: "soon",   appId: "",           support: "" },
 };
