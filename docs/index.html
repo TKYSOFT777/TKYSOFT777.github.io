@@ -3,29 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>TKYSOFT — Software Developer &amp; Game Showcaser</title>
-<meta name="description" content="TKYSOFT は iPhone / iPad 向けのゲームとアプリをつくるインディーデベロッパーです。Palette Bullet 配信中。">
-<meta name="theme-color" content="#f4f2ee">
+<title>TKYSOFT — Apps &amp; Games for iPhone and iPad</title>
+<meta name="description" content="TKYSOFT は iPhone / iPad のアプリとゲームをつくる小さなスタジオです。">
+<meta name="theme-color" content="#fbfbfd">
 <meta property="og:type" content="website">
-<meta property="og:title" content="TKYSOFT — Software Developer & Game Showcaser">
-<meta property="og:description" content="回路のように、アイデアをつなぐ。iPhone / iPad のゲームとアプリをつくるインディースタジオ。">
+<meta property="og:title" content="TKYSOFT — Apps &amp; Games for iPhone and iPad">
+<meta property="og:description" content="道具と、遊びを。iPhone と iPad のためのアプリとゲームをつくる小さなスタジオ。">
 <meta property="og:image" content="https://tkysoft777.github.io/assets/ogp.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css">
-<link rel="stylesheet" href="style.css?v=20261207a">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20261210a">
 </head>
-<body class="is-loading">
-
-<!-- ───────── Loader ───────── -->
-<div class="loader" aria-hidden="true">
-  <svg class="loader__mark" data-inline-mark viewBox="0 0 556.0 518.5"><use href="#tk-mark"/></svg>
-  <div class="loader__row mono"><span>LOADING</span><span class="loader__num">000</span></div>
-  <div class="loader__bar"><span></span></div>
-</div>
+<body>
 
 <!-- Logo symbol (reused) -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -51,23 +43,10 @@
   </defs>
 </svg>
 
-<div class="cursor" aria-hidden="true"><span class="cursor__ring"><b class="cursor__label"></b></span><span class="cursor__dot"></span></div>
-<div class="grain" aria-hidden="true"></div>
-<div class="progress" aria-hidden="true"><span></span></div>
-
-<!-- ───────── Header ───────── -->
-<header class="header">
-  <a class="brand" href="#top" aria-label="TKYSOFT トップへ">
-    <svg class="brand__mark" viewBox="0 0 556.0 518.5"><use href="#tk-mark"/></svg>
-    <span class="brand__name">TKYSOFT</span>
-  </a>
-  <nav class="nav" aria-label="メインメニュー">
-    <a href="#about" data-magnet><span data-text="About">About</span></a>
-    <a href="#works" data-magnet><span data-text="Games">Games</span></a>
-    <a href="#apps" data-magnet><span data-text="Apps">Apps</span></a>
-    <a href="#movies" data-magnet><span data-text="Movies">Movies</span></a>
-    <a href="#craft" data-magnet><span data-text="Craft">Craft</span></a>
-    <a href="#contact" class="nav__cta" data-magnet>Contact</a>
+<header class="nav" id="nav"><div class="nav__in">
+  <a class="nav__mark" href="#top" aria-label="TKYSOFT"><svg viewBox="0 0 556.0 518.5" aria-hidden="true"><use href="#tk-mark"/></svg>TKYSOFT</a>
+  <nav class="nav__links">
+    <a href="#apps" data-i18n="navApps">アプリ</a><a href="#games" data-i18n="navGames">ゲーム</a><a href="#movies" data-i18n="navMovies">動画</a><a href="#about" data-i18n="navStudio">スタジオ</a><a href="#contact" data-i18n="navContact">お問い合わせ</a>
   </nav>
   <div class="lang">
     <button class="lang__btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Language">
@@ -76,440 +55,78 @@
     </button>
     <ul class="lang__menu" role="listbox"></ul>
   </div>
-  <button class="burger" aria-label="メニュー" aria-expanded="false"><span></span><span></span></button>
-</header>
+</div></header>
 
 <main id="top">
-
-<!-- ───────── Hero ───────── -->
-<section class="hero">
-  <canvas class="hero__circuit" aria-hidden="true"></canvas>
-  <div class="hero__center">
-    <div class="hero__logo" data-tilt>
-      <svg class="hero__mark" data-inline-mark viewBox="0 0 556.0 518.5" role="img" aria-label="TKYSOFT ロゴ"><use href="#tk-mark"/></svg>
-      <span class="hero__pulse" aria-hidden="true"></span>
+<section class="hero" id="hero">
+  <div class="hero__stage">
+    <div class="icons" id="icons"></div>
+    <div class="hero__copy" id="heroCopy">
+      <p class="hero__eyebrow">TKYSOFT</p>
+      <h1 id="h1"></h1>
+      <p class="hero__sub" data-i18n="heroSub">iPhone と iPad のための、アプリとゲーム。</p>
+      <a class="hero__news" id="heroNews" target="_blank" rel="noopener"><b>NEW</b><span data-i18n="news"></span> ›</a>
     </div>
-    <h1 class="hero__title" aria-label="TKYSOFT"><span class="split" aria-hidden="true">TKYSOFT</span></h1>
-    <p class="hero__sub"><span class="reveal-line">Software Developer</span><span class="reveal-line">&amp; Game Showcaser</span></p>
-    <a class="hero__news" data-store="6843503410" href="https://apps.apple.com/jp/app/id6843503410" target="_blank" rel="noopener" data-magnet><span class="mono">NEW</span><span data-i18n="news"><b>テリトリーMAP</b> 配信中</span> <i>↗</i></a>
-  </div>
-  <div class="hero__meta">
-    <span class="mono">iOS / iPadOS — Games &amp; Apps</span>
-    <span class="mono">© 2026 TKYSOFT</span>
-  </div>
-  <a class="scroll-cue" href="#about" aria-label="下へスクロール"><span>SCROLL</span><i></i></a>
-</section>
-
-<!-- ───────── Marquee ───────── -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee__track">
-    <span>GAME DEVELOPMENT</span><b>◉</b><span>iPhone &amp; iPad</span><b>◉</b><span>UNITY</span><b>◉</b><span>SWIFT</span><b>◉</b><span>PLAYFUL ENGINEERING</span><b>◉</b><span>INDIE STUDIO</span><b>◉</b>
-    <span>GAME DEVELOPMENT</span><b>◉</b><span>iPhone &amp; iPad</span><b>◉</b><span>UNITY</span><b>◉</b><span>SWIFT</span><b>◉</b><span>PLAYFUL ENGINEERING</span><b>◉</b><span>INDIE STUDIO</span><b>◉</b>
-  </div>
-</div>
-
-<!-- ───────── About ───────── -->
-<section class="section about" id="about">
-  <div class="sec-head">
-    <span class="sec-num mono">01</span><span class="sec-line"></span><span class="sec-label mono">ABOUT</span>
-  </div>
-  <div class="about__grid">
-    <h2 class="about__lead" data-fill data-i18n="lead">回路のように、<br><em>アイデア</em>をつなぐ。</h2>
-    <div class="about__body">
-      <p data-rise data-i18n="p1">TKYSOFT は、iPhone / iPad 向けのゲームとアプリをつくるインディーデベロッパーです。</p>
-      <p data-rise data-i18n="p2">ひとつの点（ノード）から線がのび、別のアイデアとつながって、ひとつの遊びになる。ロゴに込めたのは、そんなものづくりの姿勢です。企画・デザイン・プログラム・運営まで、すべてを自分の手で回しています。</p>
-      <p class="about__en mono" data-rise>Ideas are nodes. Code is the trace that connects them.</p>
+    <div class="hero__end" id="heroEnd">
+      <h2 id="heroCount"></h2>
+      <p data-i18n="heroEnd">企画からサポートまで、ひとつのスタジオで。</p>
     </div>
-  </div>
-  <div class="stats">
-    <div class="stat"><b data-count="12">0</b><span>Titles</span><small data-i18n="s1">ゲーム &amp; アプリ</small></div>
-    <div class="stat"><b data-count="10">0</b><span>Languages</span><small data-i18n="s2">多言語対応</small></div>
-    <div class="stat"><b data-count="2">0</b><span>Platforms</span><small>iPhone / iPad</small></div>
-    <div class="stat"><b data-count="100" data-suffix="%">0</b><span>Indie</span><small data-i18n="s4">企画から運営まで</small></div>
+    <div class="cue" id="cue"><span data-i18n="cue">スクロール</span><i></i></div>
   </div>
 </section>
 
-<!-- ───────── Games (horizontal on desktop) ───────── -->
-<section class="works" id="works">
-  <div class="works__pin">
-    <div class="works__top">
-      <div class="sec-head">
-        <span class="sec-num mono">02</span><span class="sec-line"></span><span class="sec-label mono">GAMES</span>
-      </div>
-      <div class="works__row">
-        <h2 class="works__title"><span class="split">Games</span></h2>
-        <div class="works__count mono"><b class="works__cur">01</b> / <span class="works__total">05</span><span class="works__bar"><i></i></span></div>
-      </div>
-    </div>
-
-    <div class="works__track" data-cat="game">
-      <article class="work" data-game="palettebullet" style="--accent:#ff4f8b;--accent2:#2fb3ff">
-        <div class="work__info">
-          <span class="work__badge"></span>
-          <div class="work__head">
-            <img class="work__icon" src="assets/games/palettebullet-icon.jpg" alt="" width="84" height="84">
-            <div><span class="work__tag mono">ARCADE · iPhone / iPad</span><h3 class="work__name">Palette Bullet</h3></div>
-          </div>
-          <p class="work__catch" data-i18n="pbCatch">撃って描く、色彩シューティング</p>
-          <p class="work__desc" data-i18n="pbDesc">キャンバスに迫る色たちを、絵の具で撃って弾けさせよう。飛び散った色はそのまま絵になり、ステージの終わりには額縁に入った一枚の名画に。</p>
-          <ul class="work__chips mono"><li>Free</li><li>Unity 6</li><li>10 Languages</li></ul>
-          <div class="work__links"></div>
-        </div>
-        <div class="work__visual" data-tilt>
-          <div class="phone phone--back"><img src="assets/games/palettebullet-2.jpg" alt="Palette Bullet のタイトル画面" loading="lazy"></div>
-          <div class="phone"><img src="assets/games/palettebullet-1.jpg" alt="Palette Bullet のプレイ画面" loading="lazy"></div>
-          <span class="work__glow"></span>
-        </div>
-        <span class="work__index">01</span>
-      </article>
-
-      <article class="work" data-game="supernova" style="--accent:#ff8a3d;--accent2:#7b3cff">
-        <div class="work__info">
-          <span class="work__badge"></span>
-          <div class="work__head">
-            <img class="work__icon" src="assets/games/supernova-icon.jpg" alt="" width="84" height="84">
-            <div><span class="work__tag mono">PUZZLE · iPhone / iPad</span><h3 class="work__name">SUPERNOVA</h3></div>
-          </div>
-          <p class="work__catch" data-i18n="snCatch">星を融合させる重力パズル</p>
-          <p class="work__desc" data-i18n="snDesc">同じ星の核をぶつけて、より大きな星へ。重力の地平線からあふれる前に、銀河最大の超新星をつくりだせ。</p>
-          <ul class="work__chips mono"><li>Free</li><li>Capacitor</li><li>Physics</li></ul>
-          <div class="work__links"></div>
-        </div>
-        <div class="work__visual" data-tilt>
-          <div class="phone phone--back"><img src="assets/games/supernova-2.jpg" alt="SUPERNOVA の星の融合画面" loading="lazy"></div>
-          <div class="phone"><img src="assets/games/supernova-1.jpg" alt="SUPERNOVA のプレイ画面" loading="lazy"></div>
-          <span class="work__glow"></span>
-        </div>
-        <span class="work__index">02</span>
-      </article>
-
-      <article class="work work--wide" data-game="brawlerone" style="--accent:#ffcc33;--accent2:#e8352b">
-        <div class="work__info">
-          <span class="work__badge"></span>
-          <div class="work__head">
-            <img class="work__icon" src="assets/games/brawlerone-icon.jpg" alt="" width="84" height="84">
-            <div><span class="work__tag mono">ACTION · iPhone / iPad</span><h3 class="work__name">BrawlerOne</h3></div>
-          </div>
-          <p class="work__catch" data-i18n="boCatch">棒人間たちの大乱闘パーティー</p>
-          <p class="work__desc" data-i18n="boDesc">ふにゃふにゃの棒人間で、なぐって、けって、ほうり投げて大乱闘！ 近くの友だちやオンラインで最大4人、ステージから落とし合おう。</p>
-          <ul class="work__chips mono"><li>Free + Full</li><li>Ragdoll</li><li>Online 4P</li><li>13 Stages</li></ul>
-          <div class="work__links"></div>
-        </div>
-        <div class="work__visual" data-tilt>
-          <div class="tablet tablet--back"><img src="assets/games/brawlerone-2.jpg" alt="BrawlerOne の海賊船ステージ" loading="lazy"></div>
-          <div class="tablet"><img src="assets/games/brawlerone-1.jpg" alt="BrawlerOne のリングステージ" loading="lazy"></div>
-          <span class="work__glow"></span>
-        </div>
-        <span class="work__index">03</span>
-      </article>
-
-      <article class="work" data-game="barcraft" style="--accent:#d49a45;--accent2:#a65e3e">
-        <div class="work__info">
-          <span class="work__badge"></span>
-          <div class="work__head">
-            <img class="work__icon" src="assets/games/barcraft-icon.jpg" alt="" width="84" height="84">
-            <div><span class="work__tag mono">SIMULATION · iPhone / iPad</span><h3 class="work__name">Bar Craft</h3></div>
-          </div>
-          <p class="work__catch" data-i18n="bcCatch">バーテンダーの技を学ぶ</p>
-          <p class="work__desc" data-i18n="bcDesc">本物のバーに立つように、カクテルの技を一杯ずつ。67種のレシピ、シェイク・ステア・フロート、そして提供の所作まで。</p>
-          <ul class="work__chips mono"><li>3D</li><li>67 Recipes</li><li>Shake · Stir · Float</li></ul>
-          <div class="work__links"></div>
-        </div>
-        <div class="work__visual" data-tilt>
-          <div class="phone phone--back"><img src="assets/games/barcraft-2.jpg" alt="Bar Craft のメニュー画面" loading="lazy"></div>
-          <div class="phone"><img src="assets/games/barcraft-1.jpg" alt="Bar Craft のフリーポア画面" loading="lazy"></div>
-          <span class="work__glow"></span>
-        </div>
-        <span class="work__index">05</span>
-      </article>
-
-      <div class="work-end">
-        <svg viewBox="0 0 556.0 518.5" aria-hidden="true"><use href="#tk-mark"/></svg>
-        <p class="work-end__big">Next game<br>is <em>loading…</em></p>
-        <p class="work-end__sub" data-i18n="endSub">次の作品を開発中です。</p>
-      </div>
-    </div>
+<section class="story" id="apps">
+  <div class="story__head fadeup">
+    <p class="kick">Apps</p>
+    <h2 class="big" data-i18n="appsH"></h2>
   </div>
+  <div class="story__grid">
+    <div id="chaps"></div>
+    <div class="story__dev"><div class="device" id="dev"><span class="device__island"></span><div class="device__screen" id="devScreen"></div></div><div class="story__count" id="devCount"></div></div>
+  </div>
+  <div class="story__tail"></div>
 </section>
 
-<!-- ───────── Apps (horizontal on desktop) ───────── -->
-<section class="works works--apps" id="apps">
-  <div class="works__pin">
-    <div class="works__top">
-      <div class="sec-head">
-        <span class="sec-num mono">03</span><span class="sec-line"></span><span class="sec-label mono">APPS</span>
-      </div>
-      <div class="works__row">
-        <h2 class="works__title"><span class="split">Apps</span></h2>
-        <div class="works__count mono"><b class="works__cur">01</b> / <span class="works__total">05</span><span class="works__bar"><i></i></span></div>
-      </div>
-    </div>
-
-    <div class="works__track" data-cat="app">
-      <article class="work" data-game="qrultra" style="--accent:#2fd39a;--accent2:#14b8c8">
-        <div class="work__info">
-          <span class="work__badge"></span>
-          <div class="work__head">
-            <img class="work__icon" src="assets/games/qrultra-icon.jpg" alt="" width="84" height="84">
-            <div><span class="work__tag mono">UTILITY · iPhone / iPad</span><h3 class="work__name">QRultra</h3></div>
-          </div>
-          <p class="work__catch" data-i18n="qrCatch">広告なし・完全無料のQRリーダー</p>
-          <p class="work__desc" data-i18n="qrDesc">起動した瞬間からカメラが読み取りを始め、枠に合わせる必要もありません。広告も課金もなく、データはすべて端末の中だけ。ずっと無料で使えるQRコードリーダーです。</p>
-          <ul class="work__chips mono"><li>Free</li><li>No Ads</li><li>SwiftUI</li><li>Widgets</li></ul>
-          <div class="work__links"></div>
-        </div>
-        <div class="work__visual" data-tilt>
-          <div class="phone phone--back"><img src="assets/games/qrultra-2.jpg" alt="QRultra の読み取り画面" loading="lazy"></div>
-          <div class="phone"><img src="assets/games/qrultra-1.jpg" alt="QRultra の読み取り結果" loading="lazy"></div>
-          <span class="work__glow"></span>
-        </div>
-        <span class="work__index">06</span>
-      </article>
-
-      <article class="work" data-game="pilecount" style="--accent:#e07a2e;--accent2:#c8925a">
-        <div class="work__info">
-          <span class="work__badge"></span>
-          <div class="work__head">
-            <a href="https://tkysoft777.github.io/pilecount/"><img class="work__icon" src="assets/games/pilecount-icon.jpg" alt="PileCount" width="84" height="84"></a>
-            <div><span class="work__tag mono">BUSINESS · iPhone / iPad</span><h3 class="work__name">PileCount</h3></div>
-          </div>
-          <p class="work__catch" data-i18n="pcCatch">山積みの段ボールを写真で数える</p>
-          <p class="work__desc" data-i18n="pcDesc">見えている箱に印を付けると、側面写真の奥行きから見えない奥の箱まで推定し、根拠つきで報告できます。倉庫・店舗の棚卸しや入荷確認に。数える処理はすべて端末の中で行います。</p>
-          <ul class="work__chips mono"><li>Free + Pro</li><li>No Ads</li><li>SwiftUI</li><li>On-device</li></ul>
-          <div class="work__links"></div>
-        </div>
-        <div class="work__visual" data-tilt>
-          <div class="phone phone--back"><img src="assets/games/pilecount-2.jpg" alt="PileCount の結果画面" loading="lazy"></div>
-          <div class="phone"><img src="assets/games/pilecount-1.jpg" alt="PileCount のカウント画面" loading="lazy"></div>
-          <span class="work__glow"></span>
-        </div>
-        <span class="work__index">07</span>
-      </article>
-
-      <article class="work" data-game="meterledger" style="--accent:#f08a24;--accent2:#f5b400">
-        <div class="work__info">
-          <span class="work__badge"></span>
-          <div class="work__head">
-            <a href="https://tkysoft777.github.io/meterledger/"><img class="work__icon" src="assets/games/meterledger-icon.jpg" alt="メーターヨミトル" width="84" height="84"></a>
-            <div><span class="work__tag mono">BUSINESS · iPhone / iPad</span><h3 class="work__name">メーターヨミトル</h3></div>
-          </div>
-          <p class="work__catch" data-i18n="mlCatch">メーターを撮るだけで点検台帳に</p>
-          <p class="work__desc" data-i18n="mlDesc">針メーター・デジタル表示・回転式メーター・設備の銘板を撮って読み取り。注意・異常の判定、日時入りの証拠写真、PDF 点検報告書まで。写真も記録も端末の外に出ません。</p>
-          <ul class="work__chips mono"><li>Free + Pro</li><li>On-device</li><li>PDF Report</li><li>Japan only</li></ul>
-          <div class="work__links"></div>
-        </div>
-        <div class="work__visual" data-tilt>
-          <div class="phone phone--back"><img src="assets/games/meterledger-2.jpg" alt="メーターヨミトルの今日の点検画面" loading="lazy"></div>
-          <div class="phone"><img src="assets/games/meterledger-1.jpg" alt="メーターヨミトルの針メーター読み取り画面" loading="lazy"></div>
-          <span class="work__glow"></span>
-        </div>
-        <span class="work__index">08</span>
-      </article>
-
-      <article class="work" data-game="yubisashiky" style="--accent:#f5c400;--accent2:#ff8a00">
-        <div class="work__info">
-          <span class="work__badge"></span>
-          <div class="work__head">
-            <a href="https://tkysoft777.github.io/yubisashi-ky/"><img class="work__icon" src="assets/games/yubisashiky-icon.jpg" alt="ゆびさしKY" width="84" height="84"></a>
-            <div><span class="work__tag mono">SAFETY · iPhone / iPad</span><h3 class="work__name">ゆびさしKY</h3></div>
-          </div>
-          <p class="work__catch" data-i18n="kyCatch">撮って・点検・ヨシ！のKY記録</p>
-          <p class="work__desc" data-i18n="kyDesc">作業前のKY（危険予知）と指差呼称を、文字を打たずに声とタップで記録。現場写真・点検結果・声を封印して、あとから書き換えると分かる記録として残します。報告書PDFはそのまま元請に提出できます。</p>
-          <ul class="work__chips mono"><li>Free + Pro</li><li>Voice</li><li>Tamper-evident</li><li>Japan only</li></ul>
-          <div class="work__links"></div>
-        </div>
-        <div class="work__visual" data-tilt>
-          <div class="phone phone--back"><img src="assets/games/yubisashiky-2.jpg" alt="ゆびさしKYのホーム画面" loading="lazy"></div>
-          <div class="phone"><img src="assets/games/yubisashiky-1.jpg" alt="ゆびさしKYの現場チェック画面" loading="lazy"></div>
-          <span class="work__glow"></span>
-        </div>
-        <span class="work__index">09</span>
-      </article>
-
-      <article class="work" data-game="displazma" style="--accent:#8a5cff;--accent2:#14d2c8">
-        <div class="work__info">
-          <span class="work__badge"></span>
-          <div class="work__head">
-            <img class="work__icon" src="assets/games/displazma-icon.jpg" alt="" width="84" height="84">
-            <div><span class="work__tag mono">SOCIAL · iPhone / iPad</span><h3 class="work__name">DISPLAZMA</h3></div>
-          </div>
-          <p class="work__catch" data-i18n="dzCatch">ペルソナで語り、考えをつなぐ</p>
-          <p class="work__desc" data-i18n="dzDesc">ひとつのアカウントで、いくつものペルソナを。枝分かれするスレッドと、人とテーマの距離が見えるリレーションで、あなたの考えが誰かの考えとつながっていく。</p>
-          <ul class="work__chips mono"><li>SwiftUI</li><li>Node.js</li><li>In Development</li></ul>
-          <div class="work__links"></div>
-        </div>
-        <div class="work__visual" data-tilt>
-          <div class="phone phone--back"><img src="assets/games/displazma-2.jpg" alt="DISPLAZMA のスレッド画面（開発中）" loading="lazy"></div>
-          <div class="phone"><img src="assets/games/displazma-1.jpg" alt="DISPLAZMA のホーム画面（開発中）" loading="lazy"></div>
-          <span class="work__glow"></span>
-        </div>
-        <span class="work__index">04</span>
-      </article>
-
-      <article class="work" data-game="countback" style="--accent:#ff5a3c;--accent2:#ffa36c">
-        <div class="work__info">
-          <span class="work__badge"></span>
-          <div class="work__head">
-            <a href="https://tkysoft777.github.io/countback/"><img class="work__icon" src="assets/games/countback-icon.jpg" alt="ダンドリ" width="84" height="84"></a>
-            <div><span class="work__tag mono">PRODUCTIVITY · iPhone / iPad</span><h3 class="work__name" data-i18n="dbName">ダンドリ</h3></div>
-          </div>
-          <p class="work__catch" data-i18n="dbCatch">ゴールから逆算する、みんなの段取り</p>
-          <p class="work__desc" data-i18n="dbDesc">出発・開演・ゲスト到着の時刻を決めるだけで、家族やチームのそれぞれが「いつ何を始めればいいか」を逆算。遅れたら延長か死守か、早く終わったら前倒し。進行中はロック画面に残り時間を表示します。</p>
-          <ul class="work__chips mono"><li>Free + Pro</li><li>Live Activity</li><li>Widgets</li><li>ja / en</li></ul>
-          <div class="work__links"></div>
-        </div>
-        <div class="work__visual" data-tilt>
-          <div class="phone phone--back"><img src="assets/games/countback-2.jpg" alt="ダンドリのタイムライン画面" loading="lazy"></div>
-          <div class="phone"><img src="assets/games/countback-1.jpg" alt="ダンドリのホーム画面" loading="lazy"></div>
-          <span class="work__glow"></span>
-        </div>
-        <span class="work__index">06</span>
-      </article>
-
-      <article class="work" data-game="practicalcalc" style="--accent:#f0a81c;--accent2:#ffd36a">
-        <div class="work__info">
-          <span class="work__badge"></span>
-          <div class="work__head">
-            <a href="https://tkysoft777.github.io/practicalcalc/"><img class="work__icon" src="assets/games/practicalcalc-icon.jpg" alt="Practical Calc" width="84" height="84"></a>
-            <div><span class="work__tag mono">UTILITIES · iPhone</span><h3 class="work__name">Practical Calc</h3></div>
-          </div>
-          <p class="work__catch" data-i18n="pkCatch">カメラで数字を読み取って計算</p>
-          <p class="work__desc" data-i18n="pkDesc">レシートや値札、伝票の数字をカメラに映してタップするだけ。打ち込まずにそのまま計算できます。縦になぞれば列ごと合計、合計欄をタップすれば検算。割り勘・単価比較・税込・外貨換算など14のテンプレート。読み取りはすべて端末の中で行います。</p>
-          <ul class="work__chips mono"><li>Free + Pro</li><li>On-device OCR</li><li>13 currencies</li><li>ja / en</li></ul>
-          <div class="work__links"></div>
-        </div>
-        <div class="work__visual" data-tilt>
-          <div class="phone phone--back"><img src="assets/games/practicalcalc-2.jpg" alt="Practical Calc の割り勘画面" loading="lazy"></div>
-          <div class="phone"><img src="assets/games/practicalcalc-1.jpg" alt="Practical Calc でレシートを検算する画面" loading="lazy"></div>
-          <span class="work__glow"></span>
-        </div>
-        <span class="work__index">07</span>
-      </article>
-
-      <article class="work" data-game="territorymap" style="--accent:#ffb547;--accent2:#3dd6c6">
-        <div class="work__info">
-          <span class="work__badge"></span>
-          <div class="work__head">
-            <a href="https://tkysoft777.github.io/territorymap/support/" data-support-ja="https://tkysoft777.github.io/territorymap/support/" data-support-en="https://tkysoft777.github.io/territorymap/en/support/"><img class="work__icon" src="assets/games/territorymap-icon.jpg" alt="テリトリーMAP" width="84" height="84"></a>
-            <div><span class="work__tag mono">NAVIGATION · iPhone</span><h3 class="work__name" data-i18n="tmName">テリトリーMAP</h3></div>
-          </div>
-          <p class="work__catch" data-i18n="tmCatch">行くほど晴れる、自分だけの地図</p>
-          <p class="work__desc" data-i18n="tmDesc">立ち寄った場所だけ霧が晴れ、行かなくなった場所はゆっくり霧に戻る地図。自分・時間・未知の地図で行動を振り返り、グループでは友人と現在地ではなく「重なる場所」だけを見せ合えます。滞在の記録は端末の中だけに保存します。</p>
-          <ul class="work__chips mono"><li>Free + Pro</li><li>H3 hex map</li><li>On-device</li><li>9 languages</li></ul>
-          <div class="work__links"></div>
-        </div>
-        <div class="work__visual" data-tilt>
-          <div class="phone phone--back"><img src="assets/games/territorymap-2.jpg" alt="テリトリーMAPのグループ画面" loading="lazy"></div>
-          <div class="phone"><img src="assets/games/territorymap-1.jpg" alt="テリトリーMAPの未知の地図" loading="lazy"></div>
-          <span class="work__glow"></span>
-        </div>
-        <span class="work__index">08</span>
-      </article>
-
-      <div class="work-end">
-        <svg viewBox="0 0 556.0 518.5" aria-hidden="true"><use href="#tk-mark"/></svg>
-        <p class="work-end__big">Next app<br>is <em>loading…</em></p>
-        <p class="work-end__sub" data-i18n="endSubApp">次のアプリも開発中です。</p>
-      </div>
-    </div>
+<section class="games" id="games">
+  <div class="games__head fadeup">
+    <p class="kick">Games</p>
+    <h2 class="big" data-i18n="gamesH"></h2>
   </div>
+  <div class="hs" id="hs"><div class="hs__stage"><div class="hs__track" id="track"></div></div></div>
 </section>
 
-<!-- ───────── Movies ───────── -->
-<section class="section movies" id="movies">
-  <div class="sec-head">
-    <span class="sec-num mono">04</span><span class="sec-line"></span><span class="sec-label mono">MOVIES</span>
+<section class="stmt" id="about"><div class="stmt__in">
+  <svg viewBox="0 0 556 518.5" id="stmtMark" aria-hidden="true"></svg>
+  <p id="stmtText"></p>
+</div></section>
+
+<section class="movies" id="movies">
+  <div class="movies__head fadeup">
+    <div><p class="kick">Movies</p><h2 class="big big--m" data-i18n="moviesH"></h2></div>
+    <div class="links" id="chans"></div>
   </div>
-  <div class="movies__row">
-    <h2 class="movies__title"><span class="split">Watch</span> <em class="split">it play.</em></h2>
-    <div class="movies__side">
-      <p data-rise data-i18n="moviesP">トレーラーやプレイ動画を YouTube・TikTok で公開していきます。</p>
-      <div class="movies__channels"></div>
-    </div>
-  </div>
-  <div class="movies__tabs" role="tablist" hidden>
-    <button role="tab" class="is-on" data-filter="all">All</button>
-    <button role="tab" data-filter="youtube">YouTube</button>
-    <button role="tab" data-filter="tiktok">TikTok</button>
-  </div>
-  <div class="swiper movies__swiper">
-    <div class="swiper-wrapper"></div>
-  </div>
-  <div class="movies__nav">
-    <button class="movies__prev" aria-label="前の動画">←</button>
-    <div class="movies__pager mono"></div>
-    <button class="movies__next" aria-label="次の動画">→</button>
-  </div>
+  <div class="reel" id="reel"></div>
 </section>
 
-<!-- ───────── Craft ───────── -->
-<section class="section craft" id="craft">
-  <div class="sec-head">
-    <span class="sec-num mono">05</span><span class="sec-line"></span><span class="sec-label mono">CRAFT</span>
-  </div>
-  <h2 class="craft__title" data-fill data-i18n="craftTitle">つくり方も、<em>回路</em>のように。</h2>
-  <div class="craft__grid">
-    <div class="card">
-      <svg class="card__ico" viewBox="0 0 64 64"><circle cx="14" cy="14" r="6"/><circle cx="50" cy="50" r="6"/><path d="M20 14H34L50 30V44"/></svg>
-      <span class="mono card__k">01 — PLAN</span>
-      <h3 data-i18n="c1h">ひらめきを設計する</h3>
-      <p data-i18n="c1p">遊びの核になる「ひとつの手ざわり」から考え、ルールとステージを組み立てます。</p>
-      <span class="card__num">01</span>
-    </div>
-    <div class="card">
-      <svg class="card__ico" viewBox="0 0 64 64"><circle cx="32" cy="12" r="6"/><circle cx="12" cy="52" r="6"/><circle cx="52" cy="52" r="6"/><path d="M32 18V34L16 48M32 34L48 48"/></svg>
-      <span class="mono card__k">02 — BUILD</span>
-      <h3 data-i18n="c2h">Unity / Swift で実装</h3>
-      <p data-i18n="c2p">物理演算・ラグドール・通信対戦まで。iPhone と iPad の両方で気持ちよく動くよう磨きます。</p>
-      <span class="card__num">02</span>
-    </div>
-    <div class="card">
-      <svg class="card__ico" viewBox="0 0 64 64"><circle cx="32" cy="32" r="7"/><circle cx="12" cy="12" r="5"/><circle cx="52" cy="12" r="5"/><circle cx="32" cy="56" r="5"/><path d="M16 16L27 27M48 16L37 27M32 39V51"/></svg>
-      <span class="mono card__k">03 — GROW</span>
-      <h3 data-i18n="c3h">遊ばれながら育てる</h3>
-      <p data-i18n="c3p">いただいた声をもとにアップデート。リリースしてからが本番だと考えています。</p>
-      <span class="card__num">03</span>
-    </div>
-  </div>
-  <div class="stack mono">
-    <span>Unity 6</span><span>C#</span><span>Swift</span><span>SwiftUI</span><span>Objective-C++</span><span>TypeScript</span><span>Capacitor</span><span>Game Center</span><span>StoreKit</span><span>AdMob</span>
-  </div>
-</section>
-
-<!-- ───────── Contact ───────── -->
-<section class="contact" id="contact">
-  <canvas class="contact__circuit" aria-hidden="true"></canvas>
-  <div class="contact__inner">
-    <span class="sec-label mono">06 — CONTACT</span>
-    <h2 class="contact__title"><span class="split">Let’s</span> <em class="split">connect.</em></h2>
-    <p data-rise data-i18n="contactP">ゲームの感想・不具合のご報告・お仕事のご相談など、お気軽にどうぞ。</p>
-    <a class="contact__mail" href="mailto:tkysoft777@gmail.com" data-magnet data-cursor="MAIL">
-      <span>tkysoft777@gmail.com</span><i>↗</i>
-    </a>
-  </div>
+<section class="contact fadeup" id="contact">
+  <h2 data-i18n="contactH"></h2>
+  <p data-i18n="contactP"></p>
+  <a class="pillbtn" href="mailto:tkysoft777@gmail.com"><span data-i18n="mailBtn">メールを送る</span></a>
+  <p class="contact__addr">tkysoft777@gmail.com</p>
 </section>
 </main>
 
-<footer class="footer">
-  <div class="footer__brand">
-    <svg viewBox="0 0 556.0 518.5"><use href="#tk-mark"/></svg>
-    <span>TKYSOFT</span>
-  </div>
-  <nav class="footer__links">
-    <a data-store href="https://apps.apple.com/jp/app/palette-bullet/id6831254343" target="_blank" rel="noopener" data-i18n="fStore">Palette Bullet（App Store）</a>
-    <a href="https://tkysoft777.github.io/palettebullet/" data-i18n="fSupport">Palette Bullet サポート</a>
-  </nav>
-  <div class="footer__social"></div>
-  <small class="mono">© 2026 TKYSOFT. All rights reserved.</small>
-</footer>
+<footer class="foot"><div class="foot__in">
+  <div class="foot__cols" id="footCols"></div>
+  <div class="foot__bot"><span>© 2026 TKYSOFT. All rights reserved.</span></div>
+</div></footer>
 
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js" defer></script>
-<script src="videos.js?v=20261207a" defer></script>
-<script src="i18n.js?v=20261207a" defer></script>
-<script src="games.js?v=20261207a" defer></script>
-<script src="main.js?v=20261207a" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="videos.js?v=20261210a"></script>
+<script src="games.js?v=20261210a"></script>
+<script src="i18n.js?v=20261210a"></script>
+<script src="main.js?v=20261210a"></script>
 </body>
 </html>
