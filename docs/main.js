@@ -67,13 +67,13 @@
       const rx = W * .40 + rnd(i, 2) * W * .06, ry = H * .36 + rnd(i, 3) * H * .08;
       const c = i % cols, r = Math.floor(i / cols);
       return { sx: Math.cos(a) * rx, sy: Math.sin(a) * ry, ss: .8 + rnd(i, 4) * .7, sr: (rnd(i, 5) - .5) * 24,
-               gx: (c - (cols - 1) / 2) * (s + gap), gy: (r - (rows - 1) / 2) * (s + gap) - H * .06 };
+               gx: (c - (Math.min(cols, icons.length - r * cols) - 1) / 2) * (s + gap), gy: (r - (rows - 1) / 2) * (s + gap) - H * .06 };
     });
   };
   let L = layout();
   if (!REDUCED) {
     icons.forEach((el, i) => gsap.set(el, { x: L[i].sx, y: L[i].sy, scale: L[i].ss, rotation: L[i].sr }));
-    gsap.from(icons, { opacity: 0, scale: .4, duration: 1.6, ease: 'expo.out', stagger: { each: .05, from: 'random' }, delay: .3, clearProps: 'opacity' });
+    gsap.from(icons.map(a => a.firstElementChild), { opacity: 0, scale: .4, duration: 1.6, ease: 'expo.out', stagger: { each: .05, from: 'random' }, delay: .3, clearProps: 'opacity' });
     gsap.timeline({ scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom bottom', scrub, invalidateOnRefresh: true } })
       .to('#heroCopy', { scale: .86, opacity: 0, y: -60, filter: 'blur(8px)', duration: .35, ease: 'power1.in' }, 0)
       .to('#cue', { opacity: 0, duration: .1 }, 0)

@@ -42,8 +42,4 @@ window.TKY_GAMES = {
                    name: "BrawlerOne", genre: "gAction", key: "bo", accent: "#ffcc33", wide: true },
   palettebullet: { cat: "game", status: "live", appId: "6831254343", support: "https://tkysoft777.github.io/palettebullet/",
                    name: "Palette Bullet", genre: "gArcade", key: "pb", accent: "#ff4f8b" },
-  supernova:     { cat: "game", status: "soon", appId: "", support: "",
-                   name: "SUPERNOVA", genre: "gPuzzle", key: "sn", accent: "#ff8a3d" },
-  displazma:     { cat: "app",  status: "soon", appId: "", support: "",
-                   name: "DISPLAZMA", genre: "gSocial", key: "dz", accent: "#8a5cff" },
 };
