@@ -145,12 +145,15 @@
 
   /* ── movies：見ている言語の動画（なければ英語）。動画がまだない配信中の作品は「近日公開」 ── */
   const ytId = u => (u.match(/(?:shorts\/|v=|youtu\.be\/)([\w-]{11})/) || [])[1];
-  const vids = (M.videos || []).filter(v => !v.lang || v.lang === lang
-    || (v.lang === 'en' && !(M.videos || []).some(o => o.game === v.game && o.lang === lang)));
+  const at = v => v.from ? Date.parse(v.from) : 0;   // 予約公開の動画は公開時刻まで出さない
+  const out = (M.videos || []).filter(v => at(v) <= Date.now()).sort((a, b) => at(b) - at(a));
+  const vids = out.filter(v => !v.lang || v.lang === lang
+    || (v.lang === 'en' && !out.some(o => o.game === v.game && o.lang === lang)));
+  const vName = g => (all.find(x => x.name === g || x.nm === g) || {}).nm || g;   // 見ている言語の作品名
   const hasVideo = new Set(vids.map(v => v.game));
   const thumb = v => v.thumb || (ytId(v.url) ? `https://i.ytimg.com/vi/${ytId(v.url)}/hqdefault.jpg` : (all.find(x => x.name === v.game || x.nm === v.game) || all[0]).shot1);
   document.getElementById('reel').innerHTML = vids.map(v => `
-    <a href="${v.url}" target="_blank" rel="noopener"><img src="${thumb(v)}" alt="" loading="lazy"><span class="play"></span><span class="cap"><small>${esc(v.game || '')}</small>${esc(v.title || '')}</span></a>`).join('')
+    <a href="${v.url}" target="_blank" rel="noopener"><img src="${thumb(v)}" alt="" loading="lazy"><span class="play"></span><span class="cap"><small>${esc(vName(v.game || ''))}</small>${esc(v.title || '')}</span></a>`).join('')
     + live.filter(x => !hasVideo.has(x.name) && !hasVideo.has(x.nm)).slice(0, 5)
       .map(x => `<div class="soon" style="background-image:linear-gradient(180deg,rgba(245,245,247,.2),#f5f5f7 62%),url(${x.shot1})"><img src="${x.icon}" alt=""><b>${esc(x.nm)}</b>${esc(t('vidSoon'))}</div>`).join('');
   const ch = M.channels || {}, chName = { youtube: 'YouTube', tiktok: 'TikTok' };
