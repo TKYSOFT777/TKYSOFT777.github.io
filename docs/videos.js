@@ -30,7 +30,8 @@ window.TKY_MEDIA = {
     tiktok: "https://www.tiktok.com/@tkysoft"
   },
   videos: [
-    { url: "https://youtu.be/1xxIBlqPeFc", title: "道具と、遊びを。ブランドムービー", game: "TKYSOFT", thumb: "assets/videos/brand-film.jpg", from: "2026-12-13T08:45+09:00" },
+    { url: "https://youtu.be/1xxIBlqPeFc", title: "道具と、遊びを。ブランドムービー", game: "TKYSOFT", thumb: "assets/videos/brand-film.jpg", lang: "ja", from: "2026-12-13T08:45+09:00" },
+    { url: "https://youtu.be/uP9qdk2rZ6I", title: "Tools and play. Brand film", game: "TKYSOFT", thumb: "assets/videos/brand-film-en.jpg", lang: "en", from: "2026-12-13T09:30+09:00" },
     { url: "https://www.youtube.com/shorts/WGOa-f5fHUI", title: "色を撃つと絵になる！？ 紹介ムービー", game: "Palette Bullet", lang: "ja" },
     { url: "https://www.youtube.com/shorts/1tMgNCMotas", title: "Shoot colors, make ART", game: "Palette Bullet", lang: "en" },
     // ── YouTube ショート（予約公開。SCHEDULED.txt と同じ） ──
